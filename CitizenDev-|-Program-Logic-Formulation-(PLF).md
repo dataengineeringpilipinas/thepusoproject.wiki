@@ -104,16 +104,13 @@ Ipinapakita ng halimbawa na ito ang dalawang control flows:
 <img width="393" alt="Screenshot 2025-02-08 at 5 47 14 am" src="https://github.com/user-attachments/assets/752f0cbc-f28d-4549-a3c5-63ed8af3241b" />
 
 3.
-<img width="591" alt="Screenshot 2025-01-27 at 8 38 07 pm" src="https://github.com/user-attachments/assets/b5db47a0-343a-43da-a4ff-a214e2d8fa5f" />
-<br/>
+<img width="695" alt="Screenshot 2025-02-08 at 5 48 07 am" src="https://github.com/user-attachments/assets/344d77a6-0bf3-440d-ba3b-f6cfa889f555" />
 
 4.
-<img width="675" alt="Screenshot 2025-01-27 at 8 38 18 pm" src="https://github.com/user-attachments/assets/c426c50c-fbc7-4ff0-a408-f04a39244b5c" />
-<br/>
+<img width="763" alt="Screenshot 2025-02-08 at 5 48 56 am" src="https://github.com/user-attachments/assets/276fdb3f-1e23-45c9-b7e1-27f633daa3ca" />
 
 5.
-<img width="738" alt="Screenshot 2025-01-27 at 8 38 33 pm" src="https://github.com/user-attachments/assets/da93ff1b-4549-4ff0-a5cf-d35a1047a888" />
-<br/>
+<img width="775" alt="Screenshot 2025-02-08 at 5 49 46 am" src="https://github.com/user-attachments/assets/db72e00a-fe91-40f8-8d8d-11cf8ddce02e" />
 
 ###   
 ## Closing Thoughts
