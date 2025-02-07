@@ -110,7 +110,7 @@ Ipinapakita ng halimbawa na ito ang dalawang control flows:
 <img width="763" alt="Screenshot 2025-02-08 at 5 48 56 am" src="https://github.com/user-attachments/assets/276fdb3f-1e23-45c9-b7e1-27f633daa3ca" />
 
 5.
-<img width="775" alt="Screenshot 2025-02-08 at 5 49 46 am" src="https://github.com/user-attachments/assets/db72e00a-fe91-40f8-8d8d-11cf8ddce02e" />
+<img width="655" alt="Screenshot 2025-02-08 at 5 50 24 am" src="https://github.com/user-attachments/assets/c2490d20-07f4-46f7-9985-95ec8f25cc0f" />
 
 ###   
 ## Closing Thoughts
