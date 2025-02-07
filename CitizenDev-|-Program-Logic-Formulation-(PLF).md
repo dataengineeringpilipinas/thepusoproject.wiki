@@ -138,3 +138,12 @@ _"Working with students in office hours, I see what a big advantage it is for st
 
 **References**  
 Scribd. (n.d.). _Program Logic Formulation_. Retrieved from [https://www.scribd.com/doc/98501211/Program-Logic-Formulation](https://www.scribd.com/doc/98501211/Program-Logic-Formulation)
+
+
+### About the Author 
+
+[Engramar Bollas](https://au.linkedin.com/in/engramarbollas)<br/>
+Moderator, DEP
+
+Engramar's raison d'etre is to serve. He is driven by service, guided by servant leadership principles. With nearly thirty years of IT experience spanning Asia, the Middle East, and Australia, he possesses extensive expertise in software development and support. Currently, he serves as a Senior Professional Services Consultant at GBG, while also directing Code.Sydney, a volunteer group aiding novice developers and non-profits. Beyond IT, Engramar is a Justice of the Peace in New South Wales. He holds a Mathematics degree major in Computer Science from the Pontifical and Royal University of Santo Tomas in Manila.
+
