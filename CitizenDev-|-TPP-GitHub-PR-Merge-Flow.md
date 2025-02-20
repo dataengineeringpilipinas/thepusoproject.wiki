@@ -9,7 +9,7 @@
 
 _Note: This is a Flask app but for this simple exercise, you do not have to run the app locally, just follow the steps below to edit a tiny part of the app just to experience the PR merge flow._
 
-## Steps
+## Step A: Raising an issue
 
 1. Go to our project [repository](https://github.com/dataengineeringpilipinas/thepusoproject).
 
@@ -23,6 +23,9 @@ _Note: This is a Flask app but for this simple exercise, you do not have to run 
 
 ![image](https://github.com/user-attachments/assets/8bd416a7-fb0c-4a41-8951-2b6ee3061f7f)
 
-4. 
+4. Issue number will then be created. 
+
+![image](https://github.com/user-attachments/assets/79a79b3b-81ce-4cbf-baf9-c10d57a2da8b)
+
 
 
