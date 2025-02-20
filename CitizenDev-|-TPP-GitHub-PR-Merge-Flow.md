@@ -7,9 +7,9 @@
 * Github Profile
 * Ask DEP to add your GitHub profile to The Puso Project repo
 
-_Note: This is a Flask app but for this simple exercise, you do not have to run the app locally, just follow the steps below to edit a tiny part of the app just to experience the PR merge flow._
+_Note: Flask app ang gamit natin for this simple exercise, di na kailangan to run the app locally, sundan niyo lang steps sa ibaba just to experience the PR merge flow._
 
-## Step A: Raising an issue
+## Step A: Pag-raise ng Issue
 
 1. Go to our project [repository](https://github.com/dataengineeringpilipinas/thepusoproject).
 
@@ -28,7 +28,7 @@ _Note: This is a Flask app but for this simple exercise, you do not have to run 
 ![image](https://github.com/user-attachments/assets/79a79b3b-81ce-4cbf-baf9-c10d57a2da8b)
 
 
-## Step B: Getting a local copy of the remote GitHub repo
+## Step B: Pagkuha ng local copy ng remote GitHub repo
 
 1. From the repo's main page, click 'Code' then copy the HTTPS link to your clipboard.  
 
@@ -40,13 +40,16 @@ Command to copy a remote repo to your local machine: `git clone https://github.c
 
 ![image](https://github.com/user-attachments/assets/dfcc21bb-f7ca-4205-bbdb-9f7e07b5b405)
 
-3. At this point you now have a local copy of the TPP project. By default, you are in the main branch (i.e. the main codebase). Before we do any changes, we need to create a separate branch before applying the code changes assigned to us.
+3. At this point meron na dapat local copy of the TPP project. By default, nasa main branch ka ng codebase. Bago tayo mag-code, create muna ng separate branch para di maapektuhan yung main branch.
 
 Command to show which branch you are currently on: `git branch`
 
 ![image](https://github.com/user-attachments/assets/cb010405-75c6-479a-89b6-34f7665c4887)
 
 4. Remember the issue number we raised earlier? We will name the branch using that number so there is traceability of our changes. 
+
+![image](https://github.com/user-attachments/assets/473d96d6-99ed-4874-b232-09e1ac1821f2)
+
 
 
 
