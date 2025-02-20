@@ -7,7 +7,7 @@
 * Github Profile
 * Ask DEP to add your GitHub profile to The Puso Project repo
 
-_Note: Flask app ang gamit natin for this simple exercise, di na kailangan to run the app locally, sundan niyo lang steps sa ibaba just to experience the PR merge flow._
+_Note: Flask app ang TPP project pero sa ngayon, hindi na kailangan to run the app locally, sundan niyo lang steps sa ibaba just to experience the PR merge flow._
 
 ## Step A: Pag-raise ng Issue
 
