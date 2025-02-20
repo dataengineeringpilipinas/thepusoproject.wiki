@@ -1,10 +1,11 @@
-# TPP GitHub PR Merge Flow
+# The Puso Project (TPP) GitHub PR Merge Flow
 
 ## Prerequisites
 * VScode
 * Python
 * Git
 * Github Profile
+* Ask DEP to add your GitHub profile to The Puso Project repo
 
 ## Steps
 
@@ -15,3 +16,11 @@
 2. Raise an issue by clicking 'Issues' then 'New Issue' like so:
 
 ![image](https://github.com/user-attachments/assets/5c4247e4-407f-40cd-b967-39ddb02b2f3d)
+
+3. Populate issue details and click 'Create.
+
+![image](https://github.com/user-attachments/assets/8bd416a7-fb0c-4a41-8951-2b6ee3061f7f)
+
+
+
+
