@@ -23,9 +23,24 @@ _Note: This is a Flask app but for this simple exercise, you do not have to run 
 
 ![image](https://github.com/user-attachments/assets/8bd416a7-fb0c-4a41-8951-2b6ee3061f7f)
 
-4. Issue number will then be created. 
+4. Issue number will then be created. Keep this number as it will be used later. 
 
 ![image](https://github.com/user-attachments/assets/79a79b3b-81ce-4cbf-baf9-c10d57a2da8b)
+
+
+## Step B: Getting a local copy of the remote GitHub repo
+
+1. From the repo's main page, click 'Code' then copy the HTTPS link to your clipboard.  
+
+![image](https://github.com/user-attachments/assets/129cd346-981e-4876-a7ae-05a00ce5fd2f)
+
+2. Then go to your machine, in command line, issue a git clone and paste the copied link from the preceding step. 
+
+`git clone https://github.com/dataengineeringpilipinas/thepusoproject.git`
+
+![image](https://github.com/user-attachments/assets/dfcc21bb-f7ca-4205-bbdb-9f7e07b5b405)
+
+
 
 
 
