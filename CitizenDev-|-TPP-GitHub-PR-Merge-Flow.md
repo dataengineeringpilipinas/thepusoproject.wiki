@@ -40,13 +40,16 @@ Command to copy a remote repo to your local computer: `git clone https://github.
 
 ![image](https://github.com/user-attachments/assets/dfcc21bb-f7ca-4205-bbdb-9f7e07b5b405)
 
-3. At this point meron na dapat local copy of the TPP project. By default, nasa main branch ka ng codebase. Bago tayo mag-code, create muna ng separate branch para di maapektuhan yung main branch.
+
+## Step C: Pag-create ng sarili nating local branch
+
+1. At this point meron na dapat local copy of the TPP project. By default, nasa main branch ka ng codebase. Bago tayo mag-code, create muna ng separate branch para di maapektuhan yung main branch.
 
 Command to show which branch you are currently on: `git branch`
 
 ![image](https://github.com/user-attachments/assets/cb010405-75c6-479a-89b6-34f7665c4887)
 
-4. Remember the issue number we raised earlier? We will name the branch using that number so there is traceability of our changes. 
+2. Remember the issue number we raised earlier? We will name the branch using that number so there is traceability of our changes. 
 
 Ang standard na sinusunod natin sa feature branch name ay issue-<issue #>-shortdescription
 
@@ -54,13 +57,21 @@ Command to show which branch you are currently on: `git checkout -b issue-36-tes
 
 ![image](https://github.com/user-attachments/assets/473d96d6-99ed-4874-b232-09e1ac1821f2)
 
-5. At this point, pwede na nating i-code ang changes na na-assign sa atin. Sa ngayon, subukan niyo lang idagdag ang pangalan niyo at linkedin profile sa datatable link under /templates/sandbox.html like so:    
+
+## Step D: Actual code changes
+
+1. At this point, pwede na nating i-code ang changes na na-assign sa atin. Sa ngayon, subukan niyo lang idagdag ang pangalan niyo at linkedin profile sa datatable link under /templates/sandbox.html then save your work like so:    
 
 ![image](https://github.com/user-attachments/assets/c2cbff37-f91a-4c25-805c-20cc57e53c20)
 
+2. At this point, mapapansin niyo na pag git status command, na yung code changes na ginawa niyo hindi pa siya naco-commit. 
 
+Command to show which branch you are currently on: `git checkout -b issue-36-test-pr-flow`
 
+![image](https://github.com/user-attachments/assets/7d8b9176-7ddd-48a4-9af3-0a5a6166b26f)
+ 
 
+## Step E: Actual code changes
 
 
 
