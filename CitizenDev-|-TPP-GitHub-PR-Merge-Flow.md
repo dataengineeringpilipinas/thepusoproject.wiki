@@ -36,9 +36,21 @@ _Note: This is a Flask app but for this simple exercise, you do not have to run 
 
 2. Then go to your machine, in command line, issue a git clone and paste the copied link from the preceding step. 
 
-`git clone https://github.com/dataengineeringpilipinas/thepusoproject.git`
+Command to copy a remote repo to your local machine: `git clone https://github.com/dataengineeringpilipinas/thepusoproject.git`
 
 ![image](https://github.com/user-attachments/assets/dfcc21bb-f7ca-4205-bbdb-9f7e07b5b405)
+
+3. At this point you now have a local copy of the TPP project. By default, you are in the main branch (i.e. the main codebase). Before we do any changes, we need to create a separate branch before applying the code changes assigned to us.
+
+Command to show which branch you are currently on: `git branch`
+
+![image](https://github.com/user-attachments/assets/cb010405-75c6-479a-89b6-34f7665c4887)
+
+4. By default 
+
+
+
+
 
 
 
