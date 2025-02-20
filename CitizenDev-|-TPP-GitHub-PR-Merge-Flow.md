@@ -28,7 +28,7 @@ _Note: Flask app ang TPP project pero sa ngayon, hindi na kailangan to run the a
 ![image](https://github.com/user-attachments/assets/79a79b3b-81ce-4cbf-baf9-c10d57a2da8b)
 
 
-## Step B: Pagkuha ng local copy ng remote GitHub repo
+## Step B: Pag-clone ng remote GitHub repo sa local computer
 
 1. From the repo's main page, click 'Code' then copy the HTTPS link to your clipboard.  
 
@@ -36,7 +36,7 @@ _Note: Flask app ang TPP project pero sa ngayon, hindi na kailangan to run the a
 
 2. Then go to your machine, in command line, issue a git clone and paste the copied link from the preceding step. 
 
-Command to copy a remote repo to your local machine: `git clone https://github.com/dataengineeringpilipinas/thepusoproject.git`
+Command to copy a remote repo to your local computer: `git clone https://github.com/dataengineeringpilipinas/thepusoproject.git`
 
 ![image](https://github.com/user-attachments/assets/dfcc21bb-f7ca-4205-bbdb-9f7e07b5b405)
 
