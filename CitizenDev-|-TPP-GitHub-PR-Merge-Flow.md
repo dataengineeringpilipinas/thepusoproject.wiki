@@ -71,7 +71,20 @@ Command to show which branch you are currently on: `git checkout -b issue-36-tes
 ![image](https://github.com/user-attachments/assets/7d8b9176-7ddd-48a4-9af3-0a5a6166b26f)
  
 
-## Step E: Actual code changes
+## Step E: PR (Pull Request) Submission 
+
+1. At this point ready na tayo ipasa ang ating trabaho. 
+
+2. Madalas pag nagpapasa ng trabaho, we do the "Git Dance" =). Typically, eto yung tatlong steps. Add, Commit, Push. See below. 
+
+3. git add . 
+
+4. git commit 
+
+5. git push 
+
+![image](https://github.com/user-attachments/assets/07d59537-3431-4b23-8a22-b56f0fc80432)
+
 
 
 
