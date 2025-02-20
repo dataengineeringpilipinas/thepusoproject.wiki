@@ -7,6 +7,8 @@
 * Github Profile
 * Ask DEP to add your GitHub profile to The Puso Project repo
 
+_Note: This is a Flask app but for this simple exercise, you do not have to run the app locally, just follow the steps below to edit a tiny part of the app just to experience the PR merge flow._
+
 ## Steps
 
 1. Go to our project [repository](https://github.com/dataengineeringpilipinas/thepusoproject).
@@ -21,6 +23,6 @@
 
 ![image](https://github.com/user-attachments/assets/8bd416a7-fb0c-4a41-8951-2b6ee3061f7f)
 
-
+4. 
 
 
