@@ -47,16 +47,16 @@ Command to show which branch you are currently on: `git branch`
 ![image](https://github.com/user-attachments/assets/cb010405-75c6-479a-89b6-34f7665c4887)
 
 4. Remember the issue number we raised earlier? We will name the branch using that number so there is traceability of our changes. 
+
 Ang standard na sinusunod natin sa feature branch name ay issue-<issue #>-shortdescription
 
 Command to show which branch you are currently on: `git checkout -b issue-36-test-pr-flow`
 
 ![image](https://github.com/user-attachments/assets/473d96d6-99ed-4874-b232-09e1ac1821f2)
 
-5. 
+5. At this point, pwede na nating i-code ang changes na na-assign sa atin. Sa ngayon, subukan niyo lang idagdag ang pangalan niyo at linkedin profile sa datatable link under /templates/sandbox.html like so:    
 
-
-
+![image](https://github.com/user-attachments/assets/c2cbff37-f91a-4c25-805c-20cc57e53c20)
 
 
 
