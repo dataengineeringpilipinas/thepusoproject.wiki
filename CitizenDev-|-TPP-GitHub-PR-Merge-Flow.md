@@ -46,7 +46,9 @@ Command to show which branch you are currently on: `git branch`
 
 ![image](https://github.com/user-attachments/assets/cb010405-75c6-479a-89b6-34f7665c4887)
 
-4. By default 
+4. Remember the issue number we raised earlier? We will name the branch using that number so there is traceability of our changes. 
+
+
 
 
 
