@@ -107,8 +107,8 @@ That's it! You have made your very first GitHub contribution to a project. =)
 
 
 
-**References**  
-Scribd. (n.d.). _Program Logic Formulation_. Retrieved from [https://www.scribd.com/doc/98501211/Program-Logic-Formulation](https://www.scribd.com/doc/98501211/Program-Logic-Formulation)
+**Related Video**  
+[How Git Works: Explained in 4 Minutes](https://youtu.be/e9lnsKot_SQ?feature=shared)
 
 
 ### About the Author 
