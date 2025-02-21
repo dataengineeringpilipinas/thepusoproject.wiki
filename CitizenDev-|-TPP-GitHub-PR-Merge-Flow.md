@@ -99,5 +99,24 @@ git push --set-upstream origin <branch name>
  
 That's it! You have made your very first GitHub contribution to a project. =)
 
+## Step F: Branch Deletion (both in GitHub and Local) 
+1. In GitHub: You may be prompted to delete the branch withing GitHub
+![image](https://github.com/user-attachments/assets/6f89cea0-0e75-44c9-8345-e6a8e53e6e47)
+
+2. Local: 
+
+
+
+**References**  
+Scribd. (n.d.). _Program Logic Formulation_. Retrieved from [https://www.scribd.com/doc/98501211/Program-Logic-Formulation](https://www.scribd.com/doc/98501211/Program-Logic-Formulation)
+
+
+### About the Author 
+
+[Engramar Bollas](https://au.linkedin.com/in/engramarbollas)<br/>
+Moderator, DEP
+
+Meet Engramar (Bong) from our Digital Arm. Engramar's raison d'être is to serve. He is driven by service and guided by servant leadership principles. With nearly thirty years of IT experience spanning Asia, the Middle East, and Australia, he possesses extensive expertise in software development and support. Currently, he serves as a Senior Professional Services Consultant at GBG, while also directing Code.Sydney and moderating at Data Engineering Pilipinas, community groups that support novice technologists and assist non-profits and charities. In addition to his IT work, Engramar is a Justice of the Peace in New South Wales. He holds a degree in Mathematics major in Computer Science, from the Pontifical and Royal University of Santo Tomas in Manila.
+
 
 
