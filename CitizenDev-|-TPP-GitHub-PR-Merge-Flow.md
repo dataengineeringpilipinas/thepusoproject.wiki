@@ -94,6 +94,10 @@ git push --set-upstream origin <branch name>
 7. Sa 'Open a pull request' page, we have a pre-defined template para maintidihan ng team kung ano ang ipinapasa mong trabaho. 
 ![image](https://github.com/user-attachments/assets/85f570f6-866f-4cec-b177-ed4de434132c)
 
+8. May magrereview ng PR merge request mo para i-merge. 
+![image](https://github.com/user-attachments/assets/3e05abf3-bc37-4036-9a85-d34139193d5b)
+ 
+That's it! You have made your very first GitHub contribution to a project. =)
 
 
 
