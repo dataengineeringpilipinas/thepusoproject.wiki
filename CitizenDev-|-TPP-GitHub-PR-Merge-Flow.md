@@ -51,7 +51,7 @@ Command to show which branch you are currently on: `git branch`
 
 2. Remember the issue number we raised earlier? We will name the branch using that number so there is traceability of our changes. 
 
-Ang standard na sinusunod natin sa feature branch name ay issue-<issue #>-shortdescription
+Ang standard na sinusunod natin sa feature branch name ay issue-<issue #>-shortdescription (e.g. issue-36-test-pr-flow)
 
 Command to show which branch you are currently on: `git checkout -b issue-36-test-pr-flow`
 
@@ -77,12 +77,14 @@ Command to show which branch you are currently on: `git checkout -b issue-36-tes
 
 2. Madalas pag nagpapasa ng trabaho, we do the "Git Dance" =). Typically, eto yung tatlong steps. Add, Commit, Push. See below. 
 
-3. git add . 
+3. Git Add
+`git add .`
 
-4. git commit 
+4. Git Commit 
+`git commit -m "Issue 36 Test GitHub PR Flow"`
 
-5. git push 
-
+5. Git Push
+`git push `
 ![image](https://github.com/user-attachments/assets/07d59537-3431-4b23-8a22-b56f0fc80432)
 
 
