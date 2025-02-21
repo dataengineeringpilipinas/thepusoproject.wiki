@@ -84,7 +84,8 @@ Command to show which branch you are currently on: `git checkout -b issue-36-tes
 `git commit -m "Issue 36 Test GitHub PR Flow"`
 
 5. Git Push
-`git push `
+git push --set-upstream origin <branch name>
+`git push --set-upstream origin issue-36-test-pr-flow`
 ![image](https://github.com/user-attachments/assets/07d59537-3431-4b23-8a22-b56f0fc80432)
 
 
