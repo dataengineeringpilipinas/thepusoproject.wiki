@@ -88,7 +88,11 @@ git push --set-upstream origin <branch name>
 `git push --set-upstream origin issue-36-test-pr-flow`
 ![image](https://github.com/user-attachments/assets/07d59537-3431-4b23-8a22-b56f0fc80432)
 
+6. Pag na-click niyo yung hyperlink na lalabas after ng push
+![image](https://github.com/user-attachments/assets/ed97803d-1a21-45bb-8be1-0264d79d7cdd)
 
+lalabas itong Open a pull request page
+![image](https://github.com/user-attachments/assets/85f570f6-866f-4cec-b177-ed4de434132c)
 
 
 
