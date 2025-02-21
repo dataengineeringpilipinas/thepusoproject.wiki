@@ -103,13 +103,26 @@ That's it! You have made your very first GitHub contribution to a project. =)
 1. In GitHub: You may be prompted to delete the branch withing GitHub
 ![image](https://github.com/user-attachments/assets/6f89cea0-0e75-44c9-8345-e6a8e53e6e47)
 
-2. Local: 
+2. Local: Check niyo muna kung nasaang branch kayo.  
+![image](https://github.com/user-attachments/assets/2d7a4c12-b53c-4b99-b485-59dbc5fb819f)
 
+3. Local: Lipat kayo sa Main branch 
+Command: `git checkout main`
+![image](https://github.com/user-attachments/assets/e58e826e-addf-482c-b27a-c4c1257a8bce)
 
+4. Local: Pwede ng i-delete yung branch
+Command: `git branch -d issue-36-test-pr-flow`
+![image](https://github.com/user-attachments/assets/6fb2dc1f-8be1-44a0-9cf4-37023b5834c9)
+
+5. Ngayon nasa Main branch na kayo dahil wala na yung other branch. 
+
+6. Pwede na ulit mag git pull para kuning yung bagong version ng main from GitHub para laging updated ang local copy niyo in case may ibang programmer na nag-update ng main. 
+![image](https://github.com/user-attachments/assets/e5e4ac35-98fe-40df-9372-fc33ebad5e64)
+ 
+That's it! =) Just repeat the process. 
 
 **Related Video**  
 [How Git Works: Explained in 4 Minutes](https://youtu.be/e9lnsKot_SQ?feature=shared)
-
 
 ### About the Author 
 
