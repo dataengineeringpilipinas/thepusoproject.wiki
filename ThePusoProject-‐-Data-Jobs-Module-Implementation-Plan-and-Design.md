@@ -1,4 +1,4 @@
-# Implementation Plan for DataJobs Module
+# Implementation Plan for Data Jobs Module
 
 ## 1. Overview
 The **Data Jobs Module** is a feature on ThePusoProject web app (https://www.thepusoproject.ph/datajobs) that enables users to post job openings related to data fields, such as Data Engineering, Data Analysis, and more. This implementation plan outlines the key components, development phases, and deployment strategy for integrating this module into the website.
