@@ -1,7 +1,7 @@
 # Implementation Plan for DataJobs Module
 
 ## 1. Overview
-The **DataJobs Module** is a feature on ThePusoProject web app (https://www.thepusoproject.ph/datajobs) that enables users to post job openings related to data fields, such as Data Engineering, Data Analysis, and more. This implementation plan outlines the key components, development phases, and deployment strategy for integrating this module into the website.
+The **Data Jobs Module** is a feature on ThePusoProject web app (https://www.thepusoproject.ph/datajobs) that enables users to post job openings related to data fields, such as Data Engineering, Data Analysis, and more. This implementation plan outlines the key components, development phases, and deployment strategy for integrating this module into the website.
 
 ## 2. Objectives
 - Enable authenticated users to post job opportunities.
@@ -77,7 +77,7 @@ The **DataJobs Module** is a feature on ThePusoProject web app (https://www.thep
 | Missing Elements in `datajobs.html` | Buttons, search bar, and other UI components are missing from the source code. | Needs Fixing |
 | No Access to Database File | Unable to check the database manually using DB Browser for SQLite or cloud-based database servers. Needs clarification. | Needs Investigation |
 | Lack of Project Structure Documentation | Volunteers need more context on the overall structure from the main developer. | Requires Documentation |
-| Login System Inconsistencies | After logging in, users are redirected to `/dashboard`, but the top-right navigation still shows "Login / Signup" instead of the user’s session. Navigating to DataJobs still displays "Login / Signup." | Needs Revamp |
+| Login System Inconsistencies | After logging in, users are redirected to `/dashboard`, but the top-right navigation still shows "Login / Signup" instead of the user’s session. Navigating to Data Jobs still displays "Login / Signup." | Needs Revamp |
 
 
 ## 7. Authentication & Role Management Revamp Proposal
