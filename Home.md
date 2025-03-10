@@ -1,6 +1,6 @@
 # The Puso Project High Level Designs
 
-[March 10 2025 | High Level Design | Data Jobs](https://github.com/dataengineeringpilipinas/thepusoproject/wiki/High-Level-Design-%7C-Data-Jobs-Module)
+[High Level Design | Data Jobs](https://github.com/dataengineeringpilipinas/thepusoproject/wiki/High-Level-Design-%7C-Data-Jobs-Module)
 
 # The Puso Project Blogs
 
